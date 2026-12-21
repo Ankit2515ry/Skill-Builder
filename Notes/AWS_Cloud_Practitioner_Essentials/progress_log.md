@@ -4,4 +4,4 @@ Tracks every topic/keyword batch added to `Cloud_Notes.md` so notes stay organiz
 
 | Date | Module / Topic | Key Services & Terms Covered | Status |
 | :--- | :--- | :--- | :--- |
-| — | *Setup complete* | Ready for first topic | Pending |
+| 2026-12-21 | Module 1: Cloud Concepts, Global Infrastructure & Shared Responsibility | Client-Server Model, 6 Cloud Benefits, Regions, Availability Zones (AZs), High Availability, Fault Tolerance, Latency, Shared Responsibility Model (Security OF vs. IN the cloud) | Done |
